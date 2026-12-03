@@ -1,7 +1,6 @@
 import numpy as np
 import pandas as pd
 import os
-import dotenv
 import psycopg
 from sqlalchemy import create_engine
 
@@ -14,7 +13,6 @@ from dash.dependencies import Input, Output
 import dash_bootstrap_components as dbc
 
 # Connect to our deployed Neon DB
-dotenv.load_dotenv()
 NEON_DATABASE_URL_POOLED = os.getenv('NEON_DATABASE_URL_POOLED')
 NEON_DATABASE_URL_POOLED = NEON_DATABASE_URL_POOLED.replace('postgresql://', 'postgresql+psycopg://')
 engine = create_engine(NEON_DATABASE_URL_POOLED, pool_pre_ping=True)
@@ -42,7 +40,7 @@ dropdown_options = [{'label': y, 'value': x} for x, y in
 
 
 # Add a custom style sheet to control how the dashboard looks
-external_stylesheets = [dbc.themes.SOLAR]
+external_stylesheets = [dbc.themes.QUARTZ]
 
 # Define the Dash app as a Python variable
 app = Dash(__name__, external_stylesheets=external_stylesheets)

@@ -1,7 +1,6 @@
 pandas
 numpy
 requests
-python-dotenv
 sqlalchemy
 psycopg[binary]
 gunicorn
