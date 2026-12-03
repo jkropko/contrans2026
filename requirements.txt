@@ -1,6 +1,10 @@
-pandas==3.0.0
-requests==2.34.2
-numpy==2.5.2
-plotly==7.0.0
-dash==4.4.1
-
+pandas
+numpy
+requests
+python-dotenv
+sqlalchemy
+psycopg[binary]
+gunicorn
+plotly
+dash
+dash-bootstrap-components
