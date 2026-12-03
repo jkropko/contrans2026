@@ -46,6 +46,7 @@ external_stylesheets = [dbc.themes.SOLAR]
 
 # Define the Dash app as a Python variable
 app = Dash(__name__, external_stylesheets=external_stylesheets)
+server = app.server 
 
 # Populate the Dashboard's layout
 app.layout = html.Div(
